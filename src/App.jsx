@@ -13,6 +13,7 @@ import Footer from './component/Footer'
   import Moveup from './component/Moveup'
   import Loader from './component/Loader'
   import Check from './component/Check'
+import Nopage from './component/Nopage'
 
   function App() {
     const [loading, setLoading] = useState(true);
@@ -39,6 +40,12 @@ import Footer from './component/Footer'
   
   return [];  
 });
+
+// const [cart, setCart] = useState(() => {
+//   const save = localStorage.getItem("cart");
+  
+//    return save? JSON.parse(save):[]
+// });
 
   useEffect(() => {
     localStorage.setItem("cart", JSON.stringify(cart));
@@ -110,6 +117,7 @@ import Footer from './component/Footer'
  
 
 <Route path='/shop/:id'  element={<Shoproinfo addToCart={addToCart} orderaddes={orderaddes}/>  } />
+ <Route path='*'  element={ <Nopage/> } />
 
 
        </Routes>

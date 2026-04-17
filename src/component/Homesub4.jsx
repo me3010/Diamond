@@ -22,7 +22,7 @@
     </div>
     <div  className="col-md-8   ">
       <div  className="card-body position-relative  w-auto mx-auto    qq ">
-         <p  className="card-text ms-3   ">Exceptional brilliance in  diamond </p>
+         <p  className="card-text ms-3   ">Exceptional in  diamond </p>
          <p className='ms-3'> <span className=' text-uppercase  nm    '>Harry Winston</span> ,Master Jeweler</p>
        </div>
     </div>

@@ -23,7 +23,7 @@ const Moveup = () => {
     <>
       <i
         ref={up}
-        className="bi bi-arrow-up-circle-fill nm position-fixed fs-2 bottom-0 me-2 mb-2 end-0"
+        className="bi bi-arrow-up-circle-fill nm position-fixed fs-1 bottom-0 me-2 mb-2 end-0"
         style={{ display: "none", cursor: "pointer" }}
         onClick={()=>window.scrollTo({top:0,behavior:"smooth"})}
       ></i>

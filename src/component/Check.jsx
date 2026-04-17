@@ -15,7 +15,7 @@ const Check = ( {setisorder, setCart, setorder,cart}) => {
   if (city !== "" && fname !== "" && lname !== "" && address !== "" && email !== "" && phone !== "") {
     
      const newOrder = {
-      id: Date.now(),
+      id: Math.random(),
       items: [...cart] 
     };
 

@@ -88,7 +88,7 @@ setTimeout(()=> x("/shop")
 
   return (
  
- <div className="row row-cols-1 row-cols-lg-2        gx-5   mx-auto pt-5  ww"    style={{width :"70%"  }} >
+ <div className="row row-cols-1 row-cols-lg-2        gx-2   mx-auto pt-5  ww"    style={{width :"70%"  }} >
   <div className="col     mt-5 pt-5        ">
     <div className="card pe-lg-5 border-0  ">
        <div className="card-body  pe-lg-5 me-lg-3 ">

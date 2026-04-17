@@ -83,7 +83,7 @@ const removeall=( )=>{
          <div   className='col-xl-4   d-flex    flex-wrap align-items-center   s   g col-lg-4 col-md-2 col-9'> 
 
     < NavLink className="navbar-brand d-inline-block   accordion  " to={"/"}  >
-    <img src="https://i.pinimg.com/736x/eb/9a/dd/eb9add1f1d58c83de0d32be39b24de80.jpg" alt="" height={"100px"} width={"160px"} />
+    <img src="https://i.pinimg.com/736x/eb/9a/dd/eb9add1f1d58c83de0d32be39b24de80.jpg" alt="" height={"80px"} width={"160px"} />
     </NavLink>
      <p   className="navbar-toggler w-auto    "  data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation"> 
 

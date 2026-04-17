@@ -34,8 +34,7 @@ const Homesub3 = ({ addToCart,orderaddes }) => {
   const swiperRef = useRef(null);
   const handleCartClick = () => {
     setshow(true);
-    if (timer.current) clearTimeout(timer.current);
-    timer.current = setTimeout(() => setshow(false), 1000);
+     timer.current = setTimeout(() => setshow(false), 1000);
   };
 
   return (

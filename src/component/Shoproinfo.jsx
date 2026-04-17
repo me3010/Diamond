@@ -3,16 +3,22 @@ import { NavLink } from 'react-router-dom'
 import Proinfo from './Proinfo';
 import { useParams } from 'react-router-dom';
 import { useState,useEffect } from 'react';
+import { useNavigate } from 'react-router-dom';
 
-const Shoproinfo = (  {addToCart,orderaddes}) => {
+ const Shoproinfo = (  {addToCart,orderaddes}) => {
+  const x=useNavigate()
+
   const [product,setProduct]=useState(null)
   const {id}= useParams()
   useEffect(()=>{
     const found= Proinfo.find((e)=>e.id=== Number(id))
     if(found)
       setProduct(found)
+    else
+      x("*")
+x
     
-  },[id])
+  },[id,x])
   const handle = (product) => {
   addToCart({
     id: product.id,
